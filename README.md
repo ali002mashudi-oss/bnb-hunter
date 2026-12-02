@@ -1,0 +1,2 @@
+# bnb-hunter
+wallet hunter
